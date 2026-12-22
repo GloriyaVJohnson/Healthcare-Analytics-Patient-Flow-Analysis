@@ -32,4 +32,4 @@ vii) Identification and interpretation of relevant patterns and findings.
 
 ## Current Status
 
-**Planned – Pending University Approval of Stage 1.**
+**Planned – done steps of Stage 1.**
