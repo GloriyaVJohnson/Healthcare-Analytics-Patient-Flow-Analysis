@@ -19,4 +19,4 @@ The activities include duplicate assessment, missing-value investigation, correc
 
 The cleaned workbook contains the original source data, data-quality checks, cleaned dataset, and cleaning documentation.
 
-The deliverables are provided for university evaluation and approval before proceeding to subsequent project stages.
+
