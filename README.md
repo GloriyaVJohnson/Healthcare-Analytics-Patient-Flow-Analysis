@@ -1,7 +1,7 @@
 # Healthcare Analytics – Patient Flow, Admission Trends and Satisfaction Analysis
 
 <p align="center">
-  <img src="Healthcare%20Analytics%20Project%20Banner.png" alt="Healthcare Analytics Project Banner" width="100%">
+  <img src="Stage-1_Data-Cleaning-and-Preprocessing/Healthcare%20Analytics%20Project%20Banner.png" alt="Healthcare Analytics Project Banner" width="100%">
 </p>
 
 <p align="center">
@@ -12,19 +12,25 @@
 
 ## Introduction
 
-Healthcare organisations generate substantial amounts of data through patient admissions, demographic records, department referrals, waiting times, and patient feedback. Analysing this information can help identify patterns in patient flow, understand healthcare service utilisation, and provide insights that support informed decision-making.
+Healthcare organisations generate substantial amounts of data through patient admissions, demographic records, department referrals, waiting times and patient feedback. Analysing this information can help identify patterns in patient flow, understand healthcare service utilisation and provide insights that support informed decision-making.
 
-This project, titled **Healthcare Analytics – Patient Flow, Admission Trends and Satisfaction Analysis**, focuses on applying data analytics techniques to a healthcare dataset.
+This project, titled **Healthcare Analytics – Patient Flow, Admission Trends and Satisfaction Analysis**, focuses on applying data analytics techniques to a healthcare patient flow dataset.
 
-The project begins with understanding the dataset, assessing its quality, identifying inconsistencies and performing necessary data-cleaning and preprocessing activities. The prepared dataset will serve as the foundation for subsequent exploratory analysis and visualisation.
+The project follows a structured, multi-stage analytical approach, beginning with dataset understanding, data-quality assessment, data cleaning and preprocessing. Subsequent stages will focus on exploratory data analysis, identifying meaningful patterns and developing data visualisations.
 
-The work follows a structured approach, with particular attention to data accuracy, consistency, documentation and preservation of original information.
+Particular attention is given to data accuracy, consistency, documentation, preservation of original information and transparency in analytical decisions.
 
 ## Project Overview
 
-The project uses patient flow data to examine different aspects of healthcare service delivery, including patient demographics, admission patterns, departmental referrals, waiting times and satisfaction scores.
+The project uses healthcare patient flow data to examine different aspects of healthcare service delivery, including:
 
-The initial phase concentrates on preparing a reliable dataset through systematic data-quality checks and documented cleaning decisions.
+- Patient demographics
+- Admission patterns
+- Department referrals
+- Patient waiting times
+- Patient satisfaction scores
+
+The work is organised into three stages to maintain a systematic and traceable project workflow.
 
 ### Project Objectives
 
@@ -34,9 +40,82 @@ The initial phase concentrates on preparing a reliable dataset through systemati
 - Validate date, time, numerical and categorical fields.
 - Investigate missing-value distributions.
 - Preserve information when reliable replacement values are unavailable.
-- Maintain detailed documentation of the cleaning process.
-- Prepare the dataset for further analytical investigation.
-- Develop meaningful insights through subsequent analysis and visualisation.
+- Maintain detailed documentation of the data-cleaning process.
+- Prepare a reliable dataset for further analytical investigation.
+- Identify meaningful patterns and insights through subsequent analysis.
+- Present analytical findings through appropriate visualisations and dashboards.
+
+## Project Workflow and Stage Overview
+
+The project is organised into three major stages.
+
+| Stage | Project Component | Description | Current Status |
+|---|---|---|---|
+| Stage 1 | Data Cleaning and Preprocessing | Dataset assessment, cleaning, validation and documentation | Completed – Approval Pending |
+| Stage 2 | Exploratory Data Analysis | Investigation of patient demographics, admission trends and healthcare patterns | Planned |
+| Stage 3 | Data Visualization and Dashboard Development | Development of analytical visualisations and an interactive dashboard | Planned |
+
+### Stage 1 – Data Cleaning and Preprocessing
+
+This stage focuses on examining the original dataset, identifying data-quality issues, correcting inconsistencies, validating data fields and documenting all cleaning decisions.
+
+**Stage 1 Deliverables:**
+
+- Original dataset preservation
+- Data-quality assessment
+- Cleaned healthcare dataset
+- Data-cleaning and verification documentation
+- Preliminary analytical fields
+
+[View Stage 1 – Data Cleaning and Preprocessing](Stage-1_Data-Cleaning-and-Preprocessing/README.md)
+
+### Stage 2 – Exploratory Data Analysis
+
+This stage is planned to investigate the cleaned dataset and identify meaningful patterns, distributions and relationships within the available healthcare information.
+
+**Planned Activities:**
+
+i) Patient demographic analysis.
+
+ii) Patient admission trend analysis.
+
+iii) Monthly and weekday admission patterns.
+
+iv) Department referral analysis.
+
+v) Patient waiting-time analysis.
+
+vi) Patient satisfaction analysis.
+
+[View Stage 2 – Exploratory Data Analysis](Stage-2_Exploratory-Data-Analysis/README.md)
+
+### Stage 3 – Data Visualization and Dashboard Development
+
+This stage is planned to communicate the analytical findings through meaningful visualisations and an interactive dashboard.
+
+**Planned Activities:**
+
+i) Identification of suitable visualisation techniques.
+
+ii) Development of key performance indicators.
+
+iii) Patient admission trend visualisation.
+
+iv) Patient demographic visualisation.
+
+v) Department referral analysis visualisation.
+
+vi) Patient waiting-time visualisation.
+
+vii) Patient satisfaction visualisation.
+
+viii) Development of an interactive Power BI dashboard.
+
+[View Stage 3 – Data Visualization and Dashboard Development](Stage-3_Data-Visualization-and-Dashboard/README.md)
+
+**Note:** Stages 2 and 3 will commence after the required university approval of Stage 1.
+
+---
 
 ## Dataset Description
 
@@ -52,8 +131,11 @@ The dataset, **Healthcare Analytics – Patient Flow Data**, was obtained from K
 | Original Columns | 11 |
 | File Format | CSV |
 
-**Original Dataset:**  
+**Original Dataset Source:**
+
 [Healthcare Analytics – Patient Flow Data on Kaggle](https://www.kaggle.com/datasets/hassanjameelahmed/healthcare-analytics-patient-flow-data)
+
+The original CSV file is preserved separately in the `Dataset` directory to maintain data integrity and provide traceability.
 
 ### Dataset Attributes
 
@@ -73,29 +155,37 @@ The dataset, **Healthcare Analytics – Patient Flow Data**, was obtained from K
 
 ## Tools and Technologies
 
-The following tools and techniques were used during the current project stage.
+The following tools and techniques were used during Stage 1.
 
-**Microsoft Excel**
-- Data inspection and preparation
+### Microsoft Excel
+
+- Dataset inspection and preparation
 - Excel formulas and functions
 - Sorting and filtering
 - Conditional Formatting
-- Duplicate value assessment
+- Duplicate-value assessment
 - Date and time formatting
 - Numerical and categorical verification
-- Data cleaning documentation
+- Missing-value investigation
+- Data-cleaning documentation
 
-**GitHub**
+### GitHub
+
 - Project repository management
 - Dataset and documentation storage
-- Project version tracking
+- Version tracking through commits
+- Organisation of project stages
 - Presentation of project progress
 
-## Data Cleaning Methodology
+**Planned Technology for Subsequent Stages:** Power BI for data visualisation and dashboard development.
+
+---
+
+## Data Cleaning Methodology and Verification Summary
 
 Data cleaning was performed systematically to improve the consistency, reliability and usability of the dataset.
 
-The original dataset was preserved separately, and identified issues were examined before any modifications were made. Each cleaning decision was based on the available information and documented in the Excel workbook.
+The original dataset was preserved separately. Identified issues were investigated before modifications were made, and each decision was based on the available information.
 
 ### Data Cleaning and Verification Activities
 
@@ -107,43 +197,41 @@ Examined the dataset structure, column headers, total record count and available
 
 Checked the entire dataset for duplicate records. No duplicate records were identified. Patient ID uniqueness was also verified separately.
 
-**iii) Missing Value Investigation**
+**iii) Missing-Value Investigation**
 
-Used Excel functions, including `COUNTBLANK`, `COUNTIF`, and `COUNTIFS`, to identify and investigate missing-value indicators.
+Used Excel functions, including `COUNTBLANK`, `COUNTIF` and `COUNTIFS`, to identify and investigate missing-value indicators.
 
-Department Referral and Patient Satisfaction Score received particular attention because of their substantial missing-value counts.
+Particular attention was given to Department Referral and Patient Satisfaction Score because of their substantial missing-value counts.
 
 **iv) Gender Data Correction**
 
 Identified an inconsistent spelling, `Femaleemale`, in the Patient Gender column. Seventeen affected entries were corrected to `Female`. The corrected column was subsequently verified.
 
-**v) Date Format Verification**
+**v) Date and Time Verification**
 
-Used the `ISNUMBER` function to verify that admission date values were recognised by Excel as valid numeric date values. Applied a consistent Short Date display format.
+Verified admission date and time values using Excel functions and applied consistent display formats.
 
-**vi) Time Format Verification**
+**vi) Numerical Data Validation**
 
-Verified admission time values using Excel functions and applied a consistent 12-hour time display format with AM/PM.
+Examined Patient Age, Patient Waittime and Patient Satisfaction Score to verify their numerical characteristics and observed ranges.
 
-**vii) Numerical Data Validation**
+**vii) Data Type and Category Verification**
 
-Examined Patient Age, Patient Waittime, and Patient Satisfaction Score to verify their numerical characteristics and observed ranges.
+Reviewed text-based fields and examined categorical consistency in Patient Gender, Patient Race, Department Referral and Patient Admission Flag.
 
-**viii) Data Type and Category Verification**
-
-Reviewed text-based fields and examined categorical consistency in Patient Gender, Patient Race, Department Referral, and Patient Admission Flag. Valid categories were retained.
-
-**ix) Patient Name Field Review**
+**viii) Patient Name Field Review**
 
 Examined the column originally labelled `Merged`. The values contained patient name information, with no blank entries identified. The header was renamed to `Patient Name` in the cleaned worksheet only.
 
-**x) Final Data Quality Verification**
+**ix) Final Data Quality Verification**
 
 Rechecked missing-value counts, record count and column headers to ensure that the cleaning process had not resulted in unintended data loss.
 
 A total of 9,216 records were retained.
 
-## Data Quality Assessment and Findings
+---
+
+## Data Quality Assessment and Key Findings
 
 The data-quality assessment identified several important characteristics of the dataset.
 
@@ -162,7 +250,7 @@ The data-quality assessment identified several important characteristics of the 
 | Patient Waittime | Numeric whole-number values | Verified |
 | Patient Satisfaction Score | Available scores between 0 and 10 | Verified |
 
-### Missing Value Investigation
+### Missing-Value Investigation
 
 Missing-value investigation was conducted to understand the distribution of incomplete information.
 
@@ -207,8 +295,6 @@ For Patient Satisfaction Score, the range represents the available numerical val
 
 ### Categorical Consistency Verification
 
-The following categorical fields were examined:
-
 | Field | Verification Findings |
 |---|---|
 | Patient Gender | Two categories: Male and Female |
@@ -217,6 +303,8 @@ The following categorical fields were examined:
 | Patient Admission Flag | Admission and Not Admission |
 
 No additional category changes were made where the existing values were considered valid.
+
+---
 
 ## Preliminary Data Transformation
 
@@ -234,7 +322,7 @@ They provide a foundation for subsequent analysis and are documented separately 
 
 ## Excel Workbook Structure
 
-The Excel workbook is organised into four worksheets to maintain a structured and traceable workflow.
+The cleaned Excel workbook is organised into four worksheets to maintain a structured and traceable workflow.
 
 | Worksheet | Description |
 |---|---|
@@ -260,6 +348,64 @@ Each step records:
 
 This documentation provides a traceable record of the decisions and verification activities performed throughout the project.
 
+---
+
+## Repository Structure
+
+The repository is organised into separate directories to maintain a structured workflow and distinguish completed work from planned project activities.
+
+```text
+Healthcare-Analytics-Patient-Flow-Analysis/
+│
+├── README.md
+│
+├── Dataset/
+│   ├── README.md
+│   └── healthcare_analytics_patient_flow_data.csv
+│
+├── Stage-1_Data-Cleaning-and-Preprocessing/
+│   ├── README.md
+│   ├── Healthcare_Analytics_Patient_Flow_Cleaned_Data.xlsx
+│   └── Healthcare Analytics Project Banner.png
+│
+├── Stage-2_Exploratory-Data-Analysis/
+│   └── README.md
+│
+└── Stage-3_Data-Visualization-and-Dashboard/
+    └── README.md
+```
+
+### Repository Navigation
+
+| Directory | Contents |
+|---|---|
+| `Dataset` | Original, unmodified Kaggle dataset and source information |
+| `Stage-1_Data-Cleaning-and-Preprocessing` | Cleaned Excel workbook, project banner and Stage 1 documentation |
+| `Stage-2_Exploratory-Data-Analysis` | Stage 2 overview and planned activities |
+| `Stage-3_Data-Visualization-and-Dashboard` | Stage 3 overview and planned activities |
+
+---
+
+## Project Status
+
+| Component | Current Status |
+|---|---|
+| Dataset Acquisition | Completed |
+| Original Dataset Preservation | Completed |
+| Data Quality Assessment | Completed |
+| Data Cleaning and Preprocessing | Completed |
+| Cleaning Documentation | Completed |
+| Stage 1 GitHub Organisation | Completed |
+| University Stage 1 Approval | Pending |
+| Exploratory Data Analysis | Planned |
+| Dashboard Development | Planned |
+
+**Current Project Milestone:** Stage 1 – Data Cleaning and Preprocessing.
+
+The cleaned dataset and supporting documentation have been organised in the GitHub repository for the university's Stage 1 evaluation and approval process.
+
+Further analytical activities will proceed after the required approval.
+
 ## Conclusion
 
 The initial phase of this project focused on understanding, assessing, cleaning and preparing the healthcare dataset for further analysis.
@@ -268,11 +414,11 @@ The assessment identified missing information, an inconsistent gender entry and 
 
 Missing department referrals and satisfaction scores were retained rather than replaced with unsupported assumptions. All cleaning decisions and verification activities were documented in the Excel workbook.
 
-The resulting dataset provides a structured foundation for the next stages of the project, while maintaining transparency and traceability throughout the data preparation process.
+The resulting dataset provides a structured foundation for the next stages of the project while maintaining transparency, data integrity and traceability throughout the preparation process.
 
 ## Future Scope
 
-Following university project approval, the project is planned to progress through the following stages:
+Following university project approval, the project is planned to progress through the following activities:
 
 **i) Exploratory Data Analysis**
 
@@ -298,26 +444,15 @@ Investigate waiting-time distributions and differences across relevant patient g
 
 Explore available satisfaction scores and their relationship with other patient-related variables, while accounting for missing information.
 
-**vii) Data Visualisation and Dashboard Development**
+**vii) Data Visualization and Dashboard Development**
 
 Develop meaningful visualisations and an interactive dashboard to communicate the analytical findings.
 
 **viii) Final Project Documentation**
 
-Present the analysis, findings, limitations, and conclusions in a structured final report.
+Present the analysis, findings, limitations and conclusions in a structured final report.
 
 These activities are planned for subsequent project stages and will proceed after the required university approval.
-
-## Repository Contents
-
-The repository currently contains the following project files:
-
-| File | Description |
-|---|---|
-| `Healthcare_Analytics_Patient_Flow_Cleaned_Data.xlsx` | Excel workbook containing source data, quality checks, cleaned data, and cleaning documentation |
-| `Healthcare Analytics Project Banner.png` | Project infographic |
-| `healthcare_analytics_patient_flow_data.csv` | Original Kaggle dataset |
-| `README.md` | Project overview and documentation |
 
 ## Acknowledgement
 
