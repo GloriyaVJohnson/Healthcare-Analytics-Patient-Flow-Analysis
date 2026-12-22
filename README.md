@@ -402,7 +402,7 @@ Healthcare-Analytics-Patient-Flow-Analysis/
 
 **Current Project Milestone:** Stage 1 – Data Cleaning and Preprocessing.
 
-The cleaned dataset and supporting documentation have been organised in the GitHub repository for the university's Stage 1 evaluation and approval process.
+The cleaned dataset and supporting documentation have been organised in the GitHub repository for the Stage 1 evaluation and approval process.
 
 Further analytical activities will proceed after the required approval.
 
